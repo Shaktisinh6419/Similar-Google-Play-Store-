@@ -1,0 +1,8 @@
+{
+  "name": "Remix: App Market JARVIS",
+  "description": "An AI-powered Google Play Store clone with an integrated JARVIS holographic voice assistant. Commands are processed via Gemini 3.5 Flash for fully interactive, voice-controlled app installation, searching, and mini-app execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
